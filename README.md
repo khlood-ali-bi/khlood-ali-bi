@@ -14,6 +14,8 @@ Business Intelligence student at the University of Science and Technology, Sana'
 | [Yemen Coffee Data Warehouse](https://github.com/khlood-ali-bi/yemen-coffee-data-warehouse) | Python, SQLite, SQL, HTML, JavaScript | [Open](https://khlood-ali-bi.github.io/yemen-coffee-data-warehouse/) |
 | [Yemen Health Map](https://github.com/khlood-ali-bi/yemen-health-map) | Python, GeoJSON, SVG, JavaScript | [Open](https://khlood-ali-bi.github.io/yemen-health-map/) |
 | [Hibr wa Riwaya, Arabic reading app](https://github.com/khlood-ali-bi/hibr-reading-app) | Flutter, Dart | [Open](https://khlood-ali-bi.github.io/hibr-reading-app/) |
+| [Dawri, clinic queue app](https://github.com/khlood-ali-bi/dawri-queue-app) | Flutter, Dart | |
+| [Python Course Projects](https://github.com/khlood-ali-bi/python-course-projects) | Python, SQLite | |
 
 ## Training
 
