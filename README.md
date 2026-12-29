@@ -13,6 +13,7 @@ Business Intelligence student at the University of Science and Technology, Sana'
 | [Market Basket Analysis](https://github.com/khlood-ali-bi/market-basket-analysis) | Python (standard library), HTML, JavaScript | [Open](https://khlood-ali-bi.github.io/market-basket-analysis/) |
 | [Yemen Coffee Data Warehouse](https://github.com/khlood-ali-bi/yemen-coffee-data-warehouse) | Python, SQLite, SQL, HTML, JavaScript | [Open](https://khlood-ali-bi.github.io/yemen-coffee-data-warehouse/) |
 | [Yemen Health Map](https://github.com/khlood-ali-bi/yemen-health-map) | Python, GeoJSON, SVG, JavaScript | [Open](https://khlood-ali-bi.github.io/yemen-health-map/) |
+| [Hibr wa Riwaya, Arabic reading app](https://github.com/khlood-ali-bi/hibr-reading-app) | Flutter, Dart | [Open](https://khlood-ali-bi.github.io/hibr-reading-app/) |
 
 ## Training
 
